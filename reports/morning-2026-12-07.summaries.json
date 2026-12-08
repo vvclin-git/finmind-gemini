@@ -1,0 +1,55 @@
+﻿{
+  "market_summary": [
+    {
+      "heading": "美股方面",
+      "bullets": [
+        "S&P 500 收盤 7222.54，下跌 74.53（-1.0214%）。",
+        "Nasdaq Composite 收盤 23826.04，下跌 360.74（-1.4915%）。",
+        "Dow Jones Industrial Average 收盤 50420.61，下跌 340.18（-0.6702%）。",
+        "Russell 2000 收盤 2725.2556，下跌 47.6444（-1.7182%）。"
+      ]
+    },
+    {
+      "heading": "台股方面",
+      "bullets": [
+        "上市指數 收盤 38886.28，下跌 2077.18（-5.0708%）。",
+        "上櫃指數 收盤 300.13，下跌 17.77（-5.5898%）。",
+        "三大法人合計 買超 -206.7747 新台幣億元。",
+        "外資 買超 -107.0713 新台幣億元。"
+      ]
+    },
+    {
+      "heading": "其他亞股方面",
+      "bullets": [
+        "N225 收盤 59623.3594，下跌 321.3711（-0.5361%）。",
+        "HSI 收盤 22351.8594，上漲 79.3399（+0.3562%）。",
+        "KS11 收盤 5223.9399，下跌 17.6099（-0.336%）。"
+      ]
+    },
+    {
+      "heading": "匯率與商品",
+      "bullets": [
+        "USD/TWD 收盤 32.96，下跌 0.06（-0.1817%）。",
+        "黃金 收盤 3814.39，上漲 21.94（+0.5785%）。",
+        "原油 收盤 86.72，上漲 3.95（+4.7723%）。"
+      ]
+    },
+    {
+      "heading": "債市觀察",
+      "bullets": [
+        "2Y 收益率 上升 4.79。",
+        "10Y 收益率 上升 5.01。",
+        "30Y 收益率 上升 5.37。",
+        "10Y-2Y 上升 0.22（percent）。"
+      ]
+    },
+    {
+      "heading": "財經新聞",
+      "bullets": [
+        "Stock Markets Today: Sensex, Nifty climb on Asian cues, lower crude price。",
+        "Tripadvisor (TRIP) Names Alex Dichter Interim CEO as Matt Goldberg Exits。",
+        "Microsoft (MSFT) AI Chief Says Trailing Frontier Models Is Deliberate。"
+      ]
+    }
+  ]
+}
