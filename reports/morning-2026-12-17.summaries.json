@@ -1,0 +1,54 @@
+﻿{
+  "market_summary": [
+    {
+      "heading": "美股方面",
+      "bullets": [
+        "S&P 500 收盤 7196.6，上漲 222.52（+3.1907%）。",
+        "Nasdaq Composite 收盤 24420.18，上漲 971.68（+4.1439%）。",
+        "Dow Jones Industrial Average 收盤 48973.79，上漲 1057.37（+2.2067%）。",
+        "Russell 2000 收盤 2667.86，上漲 61.09（+2.3435%）。"
+      ]
+    },
+    {
+      "heading": "台股方面",
+      "bullets": [
+        "上市指數 收盤 38267.23，上漲 1400.71（+3.7994%）。",
+        "上櫃指數 收盤 303.62，上漲 12.7（+4.3655%）。",
+        "三大法人合計買超 155.8448 新台幣億元。",
+        "外資賣超 -96.2216 新台幣億元；投信買超 195.1239 新台幣億元；自營商買超 56.9425 新台幣億元。"
+      ]
+    },
+    {
+      "heading": "其他亞股方面",
+      "bullets": [
+        "N225 收盤 59765.96，上漲 1732.85（+2.986%）。",
+        "HSI 收盤 21872.67，下跌 84.14（-0.3832%）。",
+        "KS11 收盤 5153.66，上漲 113.97（+2.2614%）。"
+      ]
+    },
+    {
+      "heading": "匯率與商品",
+      "bullets": [
+        "USD/TWD 收盤 33.12，上漲 0.02（+0.0604%）。",
+        "黃金 收盤 3660.89，下跌 0.88（-0.024%）。",
+        "原油 收盤 77.73，下跌 1.46（-1.8437%）。"
+      ]
+    },
+    {
+      "heading": "債市觀察",
+      "bullets": [
+        "美國公債殖利率 2Y 上升 4.81。",
+        "10Y 上升 4.99；30Y 上升 5.38。",
+        "10Y-2Y 攀升 0.18（percent）。"
+      ]
+    },
+    {
+      "heading": "財經新聞",
+      "bullets": [
+        "Micron Q1: Another Solid Report：Micron Technology 被評為 Buy，且財報營收與獲利表現優於預期。",
+        "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint：紐約市擬推遞送監管法案，並可能提高消費者成本。",
+        "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnicks defense of Jensen Huang：美股受 AI/科技交易帶動大幅上漲。"
+      ]
+    }
+  ]
+}
