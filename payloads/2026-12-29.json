@@ -1,0 +1,391 @@
+﻿{
+  "report_date": "2026-12-29",
+  "taiwan_market": {
+    "date": "2026-12-29",
+    "twse_index": {
+      "close": 38774.44,
+      "change": 904.1,
+      "change_percent": 2.3874
+    },
+    "tpex_index": {
+      "symbol": "TPEX",
+      "name": "TPEx OTC Index",
+      "close": 300.75,
+      "change": 11.88,
+      "change_percent": 4.1126
+    },
+    "market_breadth": null
+  },
+  "taiwan_institutional": {
+    "date": "2026-12-29",
+    "foreign_investors_net_buy_sell": 224.4426,
+    "investment_trust_net_buy_sell": 83.2258,
+    "dealer_net_buy_sell": 73.4276,
+    "three_institutions_net_buy_sell": 381.096,
+    "unit": "新台幣億元"
+  },
+  "us_market": {
+    "date": "2026-12-29",
+    "indices": [
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "close": 7393.4,
+        "change": -25.57,
+        "change_percent": -0.3447
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq Composite",
+        "close": 24936.33,
+        "change": -154.3,
+        "change_percent": -0.615
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow Jones Industrial Average",
+        "close": 50455.94,
+        "change": -25.98,
+        "change_percent": -0.0515
+      },
+      {
+        "symbol": "RUT",
+        "name": "Russell 2000",
+        "close": 2686.33,
+        "change": -5.86,
+        "change_percent": -0.2177
+      }
+    ]
+  },
+  "fx": {
+    "date": "2026-12-29",
+    "usd_twd": {
+      "close": 33.03,
+      "change": -0.005,
+      "change_percent": -0.0151
+    }
+  },
+  "asia_market": {
+    "date": "2026-12-29",
+    "indices": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei 225",
+        "close": 60755.81,
+        "change": 808.54,
+        "change_percent": 1.3488,
+        "date": "2026-12-29"
+      },
+      {
+        "symbol": "HSI",
+        "name": "Hang Seng Index",
+        "close": 22496.09,
+        "change": 112.54,
+        "change_percent": 0.5028,
+        "date": "2026-12-29"
+      },
+      {
+        "symbol": "KS11",
+        "name": "KOSPI",
+        "close": 5238.44,
+        "change": 99.35,
+        "change_percent": 1.9332,
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  "commodities": {
+    "date": "2026-12-29",
+    "gold": {
+      "close": 3602.75,
+      "change": -1.14,
+      "change_percent": -0.0316,
+      "unit": "USD/oz"
+    },
+    "crude_oil": {
+      "close": 86.64,
+      "change": 2.17,
+      "change_percent": 2.569,
+      "unit": "USD/bbl"
+    }
+  },
+  "bonds": {
+    "date": "2026-12-29",
+    "yield_2y": 4.85,
+    "yield_10y": 5.07,
+    "yield_30y": 5.46,
+    "slope_10y_2y": 0.22,
+    "unit": "percent"
+  },
+  "news": [
+    {
+      "date": "2026-12-30",
+      "source": "economictimes.indiatimes.com",
+      "title": "SBI stock drops 2% as digital banking outage raises concerns",
+      "summary": "SBI shares declined 2% on Tuesday after an overnight technical fault interrupted digital banking, temporarily limiting access to Yono, UPI and other online services before operations resumed. The stock opened at ₹1,105, slipped to ₹1,079 and finished at ₹1,085. As similar outages affect banks, the RBI has called for stronger IT and cybersecurity, service continuity and timely reporting of disruptions.",
+      "summary_text": "SBI shares declined 2% on Tuesday after an overnight technical fault interrupted digital banking, temporarily limiting access to Yono, UPI and other online services before operations resumed. The stock opened at ₹1,105, slipped to ₹1,079 and finished at ₹1,085. As similar outages affect banks, the RBI has called for stronger IT and cybersecurity, service continuity and timely reporting of disruptions.",
+      "brief": "SBI shares declined 2% on Tuesday after an overnight technical fault interrupted digital banking, temporarily limiting access to Yono, UPI and other online services before operations resumed. The stock opened at ₹1,105, slipped to ₹1,079 and finished at ₹1,085. As similar outages affect banks, the RBI has called for stronger IT and cybersecurity, service continuity and timely reporting of disruptions.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sbi-shares-fall-2-after-digital-banking-outage/articleshow/137155029.cms"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "seekingalpha.com",
+      "title": "Anavex outlines cash runway through fiscal 2028 while targeting Q1 2027 topline pharmacology results",
+      "summary": "Anavex says $108.6 million in cash should fund operations through fiscal 2028, with DDI and ADME results expected in Q1 2027.",
+      "summary_text": "Anavex says $108.6 million in cash should fund operations through fiscal 2028, with DDI and ADME results expected in Q1 2027.",
+      "brief": "Anavex says $108.6 million in cash should fund operations through fiscal 2028, with DDI and ADME results expected in Q1 2027.",
+      "url": "https://seekingalpha.com/news/4687371-anavex-outlines-cash-runway-through-fiscal-2028-while-targeting-q1-2027-topline-pharmacology"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "investmentmoats.com",
+      "title": "US Bank Stocks: GATR’s Derek Thinks This Isn’t 2007",
+      "summary": "State Street SPDR S&P Bank ETF.. the larger banks are down 21%. State Street SPDR S&P Regional Banking ETF.. the smaller banks are down 22% Each time people get worried about a recession, U…",
+      "summary_text": "State Street SPDR S&P Bank ETF.. the larger banks are down 21%. State Street SPDR S&P Regional Banking ETF.. the smaller banks are down 22% Each time people get worried about a recession, U…",
+      "brief": "State Street SPDR S&P Bank ETF.. the larger banks are down 21%. State Street SPDR S&P Regional Banking ETF.. the smaller banks are down 22% Each time people get worried about a recession, U…",
+      "url": "https://investmentmoats.com/uncategorized/us-bank-stocks-not-2007-gatr/"
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-30T01:28:46+00:00",
+    "mode": "live",
+    "source_status": {
+      "finmind": {
+        "status": "ok",
+        "message": "Fetched successfully"
+      },
+      "tpex": {
+        "status": "ok",
+        "message": "Fetched successfully"
+      },
+      "marketaux": {
+        "status": "ok",
+        "message": "Fetched successfully"
+      },
+      "treasury": {
+        "status": "ok",
+        "message": "Fetched successfully"
+      },
+      "fmp": {
+        "status": "ok",
+        "message": "Fetched 4/4 U.S. indices through FMP"
+      },
+      "asia_indices": {
+        "status": "ok",
+        "message": "Resolved 3/3 Asia indices through EODHD"
+      }
+    },
+    "sources_used": [
+      "finmind",
+      "tpex",
+      "fmp",
+      "eodhd",
+      "marketaux",
+      "treasury"
+    ],
+    "partial_success": false,
+    "missing_sections": [],
+    "provider_by_field": {
+      "taiwan_market.tpex_index": "tpex",
+      "us_market.indices.SPX": "fmp",
+      "us_market.indices.IXIC": "fmp",
+      "us_market.indices.DJI": "fmp",
+      "us_market.indices.RUT": "fmp",
+      "asia_market.indices.N225": "eodhd",
+      "asia_market.indices.HSI": "eodhd",
+      "asia_market.indices.KS11": "eodhd"
+    },
+    "index_status": {
+      "us_market": {
+        "SPX": {
+          "status": "fallback",
+          "provider_used": "fmp",
+          "fallback_used": true,
+          "selected_symbol": "^GSPC",
+          "error_category": null,
+          "message": null
+        },
+        "IXIC": {
+          "status": "fallback",
+          "provider_used": "fmp",
+          "fallback_used": true,
+          "selected_symbol": "^IXIC",
+          "error_category": null,
+          "message": null
+        },
+        "DJI": {
+          "status": "fallback",
+          "provider_used": "fmp",
+          "fallback_used": true,
+          "selected_symbol": "^DJI",
+          "error_category": null,
+          "message": null
+        },
+        "RUT": {
+          "status": "fallback",
+          "provider_used": "fmp",
+          "fallback_used": true,
+          "selected_symbol": "^RUT",
+          "error_category": null,
+          "message": null
+        }
+      },
+      "asia_market": {
+        "N225": {
+          "status": "ok",
+          "provider_used": "eodhd",
+          "fallback_used": false,
+          "selected_symbol": "N225.INDX",
+          "error_category": null,
+          "message": null
+        },
+        "HSI": {
+          "status": "ok",
+          "provider_used": "eodhd",
+          "fallback_used": false,
+          "selected_symbol": "HSI.INDX",
+          "error_category": null,
+          "message": null
+        },
+        "KS11": {
+          "status": "ok",
+          "provider_used": "eodhd",
+          "fallback_used": false,
+          "selected_symbol": "KS11.INDX",
+          "error_category": null,
+          "message": null
+        }
+      }
+    },
+    "request_debug": [
+      {
+        "provider": "tpex",
+        "url": "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=data",
+        "status_code": 200,
+        "response_excerpt": "資料日期,開市,最高價,最低價,收市,漲跌  \"20261201\",\"305.59\",\"321.41\",\"305.59\",\"317.46\",\"14.37\"  \"20261202\",\"320.28\",\"329.05\",\"307.84\",\"310.92\",\"-6.54\"  \"20261203\",\"311.59\",\"324.94\",\"311.59\",\"324.92\",\"14.00\"  \"20261204\",\"326.04\",\"330.44\",\"317.67\",\"317.90\",\"-7.02\"  \"20261207\",\"315.46\",\"315.46\",\"297.17\",\"300.13\",\"-17.77\"  \"20261208\",\"299.17\",\"305.99\",\"291.67\",\"304.39\",\"4.26\"  \"20261209\",\"303.94\",\"307.00\",\"298.57\",\"30...",
+        "selected_symbol": null,
+        "rejected_candidates": [],
+        "notes": "Official TPEx OTC index dataset fetched with TPEx-specific relaxed TLS context."
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/quote?symbol=%5EGSPC&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^GSPC\",     \"name\": \"S&P 500\",     \"price\": 7393.32,     \"changePercentage\": -0.34574,     \"change\": -25.65,     \"volume\": 1432489000,     \"dayLow\": 7376.74,     \"dayHigh\": 7418.03,     \"yearHigh\": 7844.52,     \"yearLow\": 6316.91,     \"marketCap\": 0,     \"priceAvg50\": 7399.1895,     \"priceAvg200\": 7395.063,     \"exchange\": \"INDEX\",     \"open\": 7406.85,     \"previousClose\": 741...",
+        "selected_symbol": "^GSPC",
+        "rejected_candidates": [],
+        "notes": null
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/historical-price-eod/full?symbol=%5EGSPC&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^GSPC\",     \"date\": \"2026-12-29\",     \"open\": 7406.85,     \"high\": 7418.03,     \"low\": 7376.74,     \"close\": 7393.4,     \"volume\": 1845033822,     \"change\": -13.45,     \"changePercent\": -0.18159,     \"vwap\": 7398.755   },   {     \"symbol\": \"^GSPC\",     \"date\": \"2026-12-28\",     \"open\": 7395,     \"high\": 7422.55,     \"low\": 7379.1,     \"close\": 7418.97,     \"volume\": 3919760000...",
+        "selected_symbol": "^GSPC",
+        "rejected_candidates": [
+          {
+            "symbol": "^GSPC",
+            "reason": "quote failed: FMP response missing usable quote or historical index data"
+          }
+        ],
+        "notes": "Used FMP historical EOD fallback after quote failure."
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/quote?symbol=%5EIXIC&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^IXIC\",     \"name\": \"NASDAQ Composite\",     \"price\": 24936.3321,     \"changePercentage\": -0.61496,     \"change\": -154.2979,     \"volume\": 6340792908,     \"dayLow\": 24882.174,     \"dayHigh\": 25114.648,     \"yearHigh\": 27722.75,     \"yearLow\": 20690.25,     \"marketCap\": 0,     \"priceAvg50\": 24824.953,     \"priceAvg200\": 25333.676,     \"exchange\": \"INDEX\",     \"open\": 25056.54,  ...",
+        "selected_symbol": "^IXIC",
+        "rejected_candidates": [],
+        "notes": null
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/historical-price-eod/full?symbol=%5EIXIC&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^IXIC\",     \"date\": \"2026-12-29\",     \"open\": 25056.54,     \"high\": 25114.65,     \"low\": 24882.17,     \"close\": 24936.33,     \"volume\": 6669780359,     \"change\": -120.21,     \"changePercent\": -0.47975,     \"vwap\": 24997.4225   },   {     \"symbol\": \"^IXIC\",     \"date\": \"2026-12-28\",     \"open\": 25031.82,     \"high\": 25107.08,     \"low\": 24879.4,     \"close\": 25090.63,     \"volu...",
+        "selected_symbol": "^IXIC",
+        "rejected_candidates": [
+          {
+            "symbol": "^IXIC",
+            "reason": "quote failed: FMP response missing usable quote or historical index data"
+          }
+        ],
+        "notes": "Used FMP historical EOD fallback after quote failure."
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/quote?symbol=%5EDJI&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^DJI\",     \"name\": \"Dow Jones Industrial Average\",     \"price\": 50455.94,     \"changePercentage\": -0.05146397,     \"change\": -25.98,     \"volume\": 328953370,     \"dayLow\": 50344.04,     \"dayHigh\": 50584.99,     \"yearHigh\": 54744.33,     \"yearLow\": 45057.28,     \"marketCap\": 0,     \"priceAvg50\": 50923.17,     \"priceAvg200\": 50896.992,     \"exchange\": \"INDEX\",     \"open\": 50456....",
+        "selected_symbol": "^DJI",
+        "rejected_candidates": [],
+        "notes": null
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/historical-price-eod/full?symbol=%5EDJI&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^DJI\",     \"date\": \"2026-12-29\",     \"open\": 50456.11,     \"high\": 50584.99,     \"low\": 50344.04,     \"close\": 50455.94,     \"volume\": 328953370,     \"change\": -0.17,     \"changePercent\": -0.000336926489,     \"vwap\": 50460.27   },   {     \"symbol\": \"^DJI\",     \"date\": \"2026-12-28\",     \"open\": 50455.94,     \"high\": 50549.64,     \"low\": 50309.73,     \"close\": 50481.92,     \"vol...",
+        "selected_symbol": "^DJI",
+        "rejected_candidates": [
+          {
+            "symbol": "^DJI",
+            "reason": "quote failed: FMP response missing usable quote or historical index data"
+          }
+        ],
+        "notes": "Used FMP historical EOD fallback after quote failure."
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/quote?symbol=%5ERUT&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^RUT\",     \"name\": \"Russell 2000\",     \"price\": 2686.32943,     \"changePercentage\": -0.21777,     \"change\": -5.8629,     \"volume\": 0,     \"dayLow\": 2678.42511,     \"dayHigh\": 2697.44377,     \"yearHigh\": 3069.71,     \"yearLow\": 2404.99,     \"marketCap\": 0,     \"priceAvg50\": 2737.6392,     \"priceAvg200\": 2822.1157,     \"exchange\": \"INDEX\",     \"open\": 2690.01809,     \"previousCl...",
+        "selected_symbol": "^RUT",
+        "rejected_candidates": [],
+        "notes": null
+      },
+      {
+        "provider": "fmp",
+        "url": "https://financialmodelingprep.com/stable/historical-price-eod/full?symbol=%5ERUT&apikey=6GE2BCCkAdrfgpFhFkNaK1ASsxgvFUSz",
+        "status_code": 200,
+        "response_excerpt": "[   {     \"symbol\": \"^RUT\",     \"date\": \"2026-12-29\",     \"open\": 2690.02,     \"high\": 2697.44,     \"low\": 2678.43,     \"close\": 2686.33,     \"volume\": 0,     \"change\": -3.69,     \"changePercent\": -0.13717,     \"vwap\": 2688.055   },   {     \"symbol\": \"^RUT\",     \"date\": \"2026-12-28\",     \"open\": 2693.13,     \"high\": 2701.61,     \"low\": 2686.8,     \"close\": 2692.19,     \"volume\": 3919760000,     \"c...",
+        "selected_symbol": "^RUT",
+        "rejected_candidates": [
+          {
+            "symbol": "^RUT",
+            "reason": "quote failed: FMP response missing usable quote or historical index data"
+          }
+        ],
+        "notes": "Used FMP historical EOD fallback after quote failure."
+      },
+      {
+        "provider": "eodhd",
+        "url": "https://eodhd.com/api/eod/N225.INDX?api_token=69e98bc2381157.40657526&fmt=json&period=d&from=2026-12-19&to=2026-12-29",
+        "status_code": 200,
+        "response_excerpt": "[{\"date\":\"2026-12-21\",\"open\":61055.4609,\"high\":61632.0586,\"low\":60858.9414,\"close\":61438.7617,\"adjusted_close\":61438.7617,\"volume\":174100000},{\"date\":\"2026-12-22\",\"open\":61397.1484,\"high\":61653.9102,\"low\":60973.5781,\"close\":61013.6016,\"adjusted_close\":61013.6016,\"volume\":160100000},{\"date\":\"2026-12-23\",\"open\":60842.4883,\"high\":60903.5195,\"low\":60182.4609,\"close\":60196.6289,\"adjusted_close\":60196.6...",
+        "selected_symbol": "N225.INDX",
+        "rejected_candidates": [],
+        "notes": null
+      },
+      {
+        "provider": "eodhd",
+        "url": "https://eodhd.com/api/eod/HSI.INDX?api_token=69e98bc2381157.40657526&fmt=json&period=d&from=2026-12-19&to=2026-12-29",
+        "status_code": 200,
+        "response_excerpt": "[{\"date\":\"2026-12-21\",\"open\":22037.5293,\"high\":22242.0703,\"low\":22037.5293,\"close\":22214.8008,\"adjusted_close\":22214.8008,\"volume\":2662200000},{\"date\":\"2026-12-22\",\"open\":22196.6406,\"high\":22342.3301,\"low\":22154.7402,\"close\":22230.6797,\"adjusted_close\":22230.6797,\"volume\":2385200000},{\"date\":\"2026-12-23\",\"open\":22422.9297,\"high\":22858.2109,\"low\":22422.9297,\"close\":22593.4902,\"adjusted_close\":22593...",
+        "selected_symbol": "HSI.INDX",
+        "rejected_candidates": [],
+        "notes": null
+      },
+      {
+        "provider": "eodhd",
+        "url": "https://eodhd.com/api/eod/KS11.INDX?api_token=69e98bc2381157.40657526&fmt=json&period=d&from=2026-12-19&to=2026-12-29",
+        "status_code": 200,
+        "response_excerpt": "[{\"date\":\"2026-12-21\",\"open\":5212.9399,\"high\":5305.79,\"low\":5156.0298,\"close\":5290.3398,\"adjusted_close\":5290.3398,\"volume\":207600},{\"date\":\"2026-12-22\",\"open\":5261.6299,\"high\":5289.79,\"low\":5152.4902,\"close\":5173.4102,\"adjusted_close\":5173.4102,\"volume\":169500},{\"date\":\"2026-12-23\",\"open\":5200.6401,\"high\":5312.77,\"low\":5177.4902,\"close\":5223.4399,\"adjusted_close\":5223.4399,\"volume\":207100},{\"date...",
+        "selected_symbol": "KS11.INDX",
+        "rejected_candidates": [],
+        "notes": null
+      }
+    ]
+  }
+}
